@@ -6,7 +6,7 @@ const items = [
   {
     role: "Project Trainee (Intern)",
     org: "Ramco Systems • BAVN (Aviation)",
-    time: "2026 • Present",
+    time: "Feb 2026 • Apr 2026", 
     bullets: [
       "Worked on React-based modules with a focus on clean UI and maintainable code.",
       "Understood enterprise workflow patterns and product requirements in an aviation context.",
