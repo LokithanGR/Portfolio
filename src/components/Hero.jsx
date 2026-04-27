@@ -50,7 +50,7 @@ export default function Hero() {
         >
           <div className="flex flex-wrap items-center gap-2">
             <Badge><Sparkles size={14} className="mr-2" /> Loki's Portfolio</Badge>
-            <Badge><MapPin size={14} className="mr-2" /> Chennai, India</Badge>
+            <Badge><MapPin size={14} className="mr-2" /> Bengaluru, India</Badge>
             <Badge>Open to Opportunities</Badge>
           </div>
 
