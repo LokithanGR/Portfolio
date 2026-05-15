@@ -1,10 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
 
-/**
- * Premium background: animated aurora blobs + spotlight + noise.
- * Purely decorative; pointer-events disabled.
- */
 export default function Background() {
   return (
     <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
